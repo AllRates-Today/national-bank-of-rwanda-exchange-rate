@@ -32,70 +32,26 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by National Bank of Rwanda (the API currently flags this table as stale) — 60 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-24 by National Bank of Rwanda (the API currently flags this table as stale) — 16 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | RWF | buy | 401.585983 |
-| AED | RWF | reference | 402.947342 |
-| AED | RWF | sell | 404.308702 |
-| AUD | RWF | buy | 956.944316 |
-| AUD | RWF | reference | 960.188316 |
-| AUD | RWF | sell | 963.432316 |
-| BIF | RWF | buy | 0.490351 |
-| BIF | RWF | reference | 0.492014 |
-| BIF | RWF | sell | 0.493676 |
-| CAD | RWF | buy | 1026.905959 |
-| CAD | RWF | reference | 1030.387126 |
-| CAD | RWF | sell | 1033.868293 |
-| CHF | RWF | buy | 1703.36653 |
-| CHF | RWF | reference | 1709.140869 |
-| CHF | RWF | sell | 1714.915208 |
-| CNY | RWF | buy | 219.90473 |
-| CNY | RWF | reference | 220.650198 |
-| CNY | RWF | sell | 221.395665 |
-| DKK | RWF | buy | 210.760625 |
-| DKK | RWF | reference | 211.475094 |
-| DKK | RWF | sell | 212.189564 |
-| ETB | RWF | buy | 9.126435 |
-| ETB | RWF | reference | 9.157373 |
-| ETB | RWF | sell | 9.188311 |
-| EUR | RWF | buy | 1575.536249 |
-| EUR | RWF | reference | 1580.877249 |
-| EUR | RWF | sell | 1586.218249 |
-| GBP | RWF | buy | 1882.693545 |
-| GBP | RWF | reference | 1889.075795 |
-| GBP | RWF | sell | 1895.458045 |
-| INR | RWF | buy | 15.871143 |
-| INR | RWF | reference | 15.924945 |
-| INR | RWF | sell | 15.978748 |
-| JPY | RWF | buy | 9.115898 |
-| JPY | RWF | reference | 9.1468 |
-| JPY | RWF | sell | 9.177703 |
-| KES | RWF | buy | 11.319616 |
-| KES | RWF | reference | 11.357989 |
-| KES | RWF | sell | 11.396362 |
-| NOK | RWF | buy | 148.121061 |
-| NOK | RWF | reference | 148.623185 |
-| NOK | RWF | sell | 149.125309 |
-| SAR | RWF | buy | 393.224296 |
-| SAR | RWF | reference | 394.557309 |
-| SAR | RWF | sell | 395.890323 |
-| SEK | RWF | buy | 139.916636 |
-| SEK | RWF | reference | 140.390947 |
-| SEK | RWF | sell | 140.865259 |
-| TZS | RWF | buy | 0.52794 |
-| TZS | RWF | reference | 0.529729 |
-| TZS | RWF | sell | 0.531519 |
-| UGX | RWF | buy | 0.34099 |
-| UGX | RWF | reference | 0.342146 |
-| UGX | RWF | sell | 0.343302 |
-| USD | RWF | buy | 1474.945 |
-| USD | RWF | reference | 1479.945 |
-| USD | RWF | sell | 1484.945 |
-| ZAR | RWF | buy | 82.55505 |
-| ZAR | RWF | reference | 82.834908 |
-| ZAR | RWF | sell | 83.114766 |
+| AED | RWF | reference | 402.95251 |
+| AUD | RWF | reference | 965.324481 |
+| BIF | RWF | reference | 0.492127 |
+| CAD | RWF | reference | 1031.288342 |
+| CHF | RWF | reference | 1712.985503 |
+| CNY | RWF | reference | 221.484741 |
+| EUR | RWF | reference | 1582.824287 |
+| GBP | RWF | reference | 1890.464111 |
+| INR | RWF | reference | 15.941247 |
+| JPY | RWF | reference | 9.143788 |
+| KES | RWF | reference | 11.376679 |
+| SAR | RWF | reference | 394.515882 |
+| TZS | RWF | reference | 0.525807 |
+| UGX | RWF | reference | 0.342 |
+| USD | RWF | reference | 1480.105 |
+| ZAR | RWF | reference | 83.400535 |
 
 </details>
 
