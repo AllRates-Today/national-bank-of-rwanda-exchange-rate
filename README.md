@@ -32,26 +32,26 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by National Bank of Rwanda (the API currently flags this table as stale) — 16 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-29 by National Bank of Rwanda — 16 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | RWF | reference | 402.95251 |
-| AUD | RWF | reference | 965.324481 |
-| BIF | RWF | reference | 0.492127 |
-| CAD | RWF | reference | 1031.288342 |
-| CHF | RWF | reference | 1712.985503 |
-| CNY | RWF | reference | 221.484741 |
-| EUR | RWF | reference | 1582.824287 |
-| GBP | RWF | reference | 1890.464111 |
-| INR | RWF | reference | 15.941247 |
-| JPY | RWF | reference | 9.143788 |
-| KES | RWF | reference | 11.376679 |
-| SAR | RWF | reference | 394.515882 |
-| TZS | RWF | reference | 0.525807 |
-| UGX | RWF | reference | 0.342 |
-| USD | RWF | reference | 1480.105 |
-| ZAR | RWF | reference | 83.400535 |
+| AED | RWF | reference | 403.020938 |
+| AUD | RWF | reference | 963.445908 |
+| BIF | RWF | reference | 0.492078 |
+| CAD | RWF | reference | 1030.439637 |
+| CHF | RWF | reference | 1710.097768 |
+| CNY | RWF | reference | 221.777306 |
+| EUR | RWF | reference | 1578.680646 |
+| GBP | RWF | reference | 1891.589641 |
+| INR | RWF | reference | 15.790218 |
+| JPY | RWF | reference | 9.09925 |
+| KES | RWF | reference | 11.377225 |
+| SAR | RWF | reference | 394.555518 |
+| TZS | RWF | reference | 0.526794 |
+| UGX | RWF | reference | 0.342578 |
+| USD | RWF | reference | 1480.175 |
+| ZAR | RWF | reference | 82.905789 |
 
 </details>
 
